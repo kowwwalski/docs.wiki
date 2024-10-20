@@ -1,0 +1,1 @@
+`/interface ethernet set ether1 mac-address=FF:FF:FF:FF:FF:FF`
